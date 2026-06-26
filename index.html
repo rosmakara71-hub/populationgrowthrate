@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ការគណនាអត្រាកំណើនប្រជាជន និងម៉ូដែលប្រជាសាស្ត្រ</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- MathJax for rendering math formulas -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&display=swap');
+        body {
+            font-family: 'Battambang', Arial, sans-serif;
+            line-height: 1.8;
+            background-color: #f3f4f6;
+        }
+        .math-block {
+            overflow-x: auto;
+            padding: 1rem 0;
+            margin: 1rem 0;
+            background-color: #f8fafc;
+            border-radius: 0.5rem;
+            border-left: 4px solid #3b82f6;
+        }
+        .input-group {
+            display: none; /* Hidden by default, toggled by JS */
+            margin-bottom: 1rem;
+        }
+        .input-group.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+<div class="max-w-6xl mx-auto p-4 md:p-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+    
+    <!-- LEFT COLUMN: CONTENT -->
+    <div class="bg-white p-6 md:p-10 rounded-2xl shadow-lg h-fit">
+        <h1 class="text-2xl md:text-3xl font-bold text-blue-800 mb-6 border-b-2 border-blue-200 pb-4">
+            ការគណនាអត្រាកំណើនប្រជាជន និងម៉ូដែលប្រជាសាស្ត្រ
+        </h1>
+        <p class="mb-6 text-gray-700">
+            ការគណនាអត្រាកំណើនប្រជាជន និងម៉ូដែលប្រជាសាស្ត្រ (Demographic Modeling) អាចធ្វើឡើងតាមរូបមន្តផ្សេងៗគ្នា ដោយអាស្រ័យលើគោលបំណងនៃការសិក្សា ចន្លោះពេលនៃទិន្នន័យ និងសម្មតិកម្មអំពីធនធានទ្រទ្រង់។ ខាងក្រោមនេះជារូបមន្ត និងម៉ូដែលសំខាន់ៗដែលត្រូវបានប្រើប្រាស់ទូទៅ៖
+        </p>
+
+        <!-- Section 1 -->
+        <div class="mb-8">
+            <h2 class="text-xl font-bold text-blue-700 mb-3">១. អត្រាកំណើនធម្មជាតិ (Natural Increase Rate)</h2>
+            <p>នេះជារូបមន្តមូលដ្ឋានបំផុតក្នុងប្រជាសាស្ត្រ ដែលគណនាផ្អែកលើចលនាធម្មជាតិ និងចលនាមេកានិចនៃប្រជាជន។</p>
+            <div class="math-block">
+                $$r = \frac{(B - D) + (I - E)}{P_0} \times 100\%$$
+            </div>
+            <ul class="list-disc pl-8 mb-3 text-sm text-gray-600">
+                <li>$B$: ចំនួនកំណើត (Births)</li>
+                <li>$D$: ចំនួនមរណភាព (Deaths)</li>
+                <li>$I$: ការធ្វើអន្តោប្រវេសន៍ចូល (Immigration)</li>
+                <li>$E$: ការធ្វើអន្តោប្រវេសន៍ចេញ (Emigration)</li>
+                <li>$P_0$: ចំនួនប្រជាជនដើមគ្រា</li>
+            </ul>
+            <p><strong>ហេតុផល៖</strong> ប្រើសម្រាប់វាយតម្លៃកត្តាជំរុញផ្ទាល់នៃការប្រែប្រួលប្រជាជនប្រចាំឆ្នាំ។</p>
+            <p class="bg-blue-50 p-3 rounded mt-2 text-sm border-l-4 border-blue-400">
+                <strong>ឧទាហារណ៍៖</strong> $r = \frac{(300,000 - 90,000) + (10,000 - 40,000)}{16,000,000} \times 100\% = 1.125\%$
+            </p>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="mb-8">
+            <h2 class="text-xl font-bold text-blue-700 mb-3">២. អត្រាកំណើនធរណីមាត្រ (Geometric Growth Rate)</h2>
+            <p>ជារូបមន្តដែលសន្មតថាប្រជាជនកើនឡើងជាដំណាក់កាលៗ ដូចជាការគិតការប្រាក់សមាសប្រចាំឆ្នាំ។</p>
+            <div class="math-block">
+                $$r = \left(\frac{P_t}{P_0}\right)^{\frac{1}{t}} - 1$$
+            </div>
+            <ul class="list-disc pl-8 mb-3 text-sm text-gray-600">
+                <li>$P_t$: ចំនួនប្រជាជននៅឆ្នាំចុងក្រោយ</li>
+                <li>$P_0$: ចំនួនប្រជាជននៅឆ្នាំចាប់ផ្តើម</li>
+                <li>$t$: ចន្លោះពេល (គិតជាឆ្នាំ)</li>
+            </ul>
+            <p><strong>ហេតុផល៖</strong> ស័ក្តិសមបំផុតសម្រាប់ការគណនាទិន្នន័យរវាងជំរឿនពីរផ្សេងគ្នា។</p>
+            <p class="bg-blue-50 p-3 rounded mt-2 text-sm border-l-4 border-blue-400">
+                <strong>ឧទាហារណ៍៖</strong> $r = \left(\frac{16.5}{15.55}\right)^{\frac{1}{5}} - 1 \approx 0.0119 \text{ ឬ } 1.19\%$
+            </p>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="mb-8">
+            <h2 class="text-xl font-bold text-blue-700 mb-3">៣. អត្រាកំណើនអិចស្ប៉ូណង់ស្យែល (Continuous Exponential Growth)</h2>
+            <p>ឆ្លុះបញ្ចាំងពីការបន្តពូជតាមបែបជីវសាស្ត្រពិតប្រាកដ ដោយសន្មតថាកំណើនកើតឡើងជាបន្តបន្ទាប់។</p>
+            <div class="math-block">
+                $$P_t = P_0 e^{rt} \implies r = \frac{\ln\left(\frac{P_t}{P_0}\right)}{t}$$
+            </div>
+            <ul class="list-disc pl-8 mb-3 text-sm text-gray-600">
+                <li>$e$: គោលលោការីតនេពែរ ($e \approx 2.71828$)</li>
+                <li>$\ln$: លោការីតនេពែរ</li>
+            </ul>
+            <p><strong>ហេតុផល៖</strong> ប្រើប្រាស់ទូលំទូលាយក្នុងគណិតវិទ្យាអេកូឡូស៊ី និងការធ្វើត្រាប់តាមទិន្នន័យអនាគត។</p>
+            <p class="bg-blue-50 p-3 rounded mt-2 text-sm border-l-4 border-blue-400">
+                <strong>ឧទាហារណ៍៖</strong> $P_{2030} = 16.5 \cdot e^{0.012 \times 6} \approx 17.73 \text{ លាននាក់}$
+            </p>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="mb-8">
+            <h2 class="text-xl font-bold text-blue-700 mb-3">៤. ម៉ូដែលកំណើនឡូជីស្ទីក (Logistic Growth Model)</h2>
+            <p>ម៉ូដែលឡូជីស្ទីក ជាសមីការឌីផេរ៉ង់ស្យែលដែលយកដែនកំណត់នៃធនធានមកគិត។</p>
+            <div class="math-block">
+                $$\frac{dP}{dt} = rP\left(1 - \frac{P}{K}\right)$$
+            </div>
+            <ul class="list-disc pl-8 mb-3 text-sm text-gray-600">
+                <li>$\frac{dP}{dt}$: អត្រាកំណើននៃប្រជាជនធៀបនឹងពេលវេលា</li>
+                <li>$r$: អត្រាកំណើនធម្មជាតិអតិបរមា</li>
+                <li>$K$: សមត្ថភាពទ្រទ្រង់ (Carrying Capacity) ជាចំនួនប្រជាជនអតិបរមាដែលធនធានអាចទ្រទ្រង់បាន។</li>
+            </ul>
+            <p><strong>ហេតុផល៖</strong> ឆ្លុះបញ្ចាំងពីតថភាពពិតនៃប្រជាសាស្ត្រ។ នៅពេល $P$ កៀកនឹង $K$ អត្រាកំណើននឹងធ្លាក់ចុះ និងរក្សាលំនឹង។</p>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="mb-4">
+            <h2 class="text-xl font-bold text-blue-700 mb-3">៥. ម៉ូដែលឥទ្ធិពល Allee (Allee Effect Model)</h2>
+            <p>ម៉ូដែលកម្រិតខ្ពស់ដែលពន្យល់ពីទំនាក់ទំនងវិជ្ជមានរវាងដង់ស៊ីតេប្រជាជន និងអត្រាកំណើន។</p>
+            <div class="math-block">
+                $$\frac{dP}{dt} = rP\left(1 - \frac{P}{K}\right)\left(\frac{P}{A} - 1\right)$$
+            </div>
+            <ul class="list-disc pl-8 mb-3 text-sm text-gray-600">
+                <li>$A$: កម្រិតប្រជាជនអប្បបរមា (Critical threshold)</li>
+            </ul>
+            <p><strong>ហេតុផល៖</strong> ប្រសិនបើទំហំប្រជាជនធ្លាក់ចុះក្រោមចំណុច $A$ អត្រាកំណើននឹងក្លាយជាអវិជ្ជមាន ហើយប្រជាជនអាចនឹងជិតផុតពូជ។</p>
+        </div>
+    </div>
+
+    <!-- RIGHT COLUMN: CALCULATOR -->
+    <div class="bg-gray-800 text-white p-6 md:p-8 rounded-2xl shadow-2xl h-fit sticky top-8 border-t-8 border-blue-500">
+        <h2 class="text-2xl font-bold mb-6 text-center text-blue-300">ឧបករណ៍គណនាគ្រប់ករណី <br><span class="text-sm font-normal text-gray-400">(Demographic Calculator)</span></h2>
+        
+        <div class="mb-6">
+            <label class="block text-sm font-bold mb-2 text-gray-300">ជ្រើសរើសម៉ូដែលគណនា៖</label>
+            <select id="calcType" class="w-full bg-gray-700 border border-gray-600 text-white rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all" onchange="updateUI()">
+                <option value="natural">១. គណនាអត្រាកំណើនធម្មជាតិ (r)</option>
+                <option value="geometric">២. គណនាអត្រាកំណើនធរណីមាត្រ (r)</option>
+                <option value="exp_forecast">៣ក. អិចស្ប៉ូណង់ស្យែល៖ ទាយប្រជាជនអនាគត (Pt)</option>
+                <option value="exp_rate">៣ខ. អិចស្ប៉ូណង់ស្យែល៖ រកអត្រាកំណើន (r)</option>
+                <option value="logistic">៤. ឡូជីស្ទីក៖ ទាយប្រជាជនអនាគត (Pt)</option>
+                <option value="allee">៥. ឥទ្ធិពល Allee៖ បំរែបំរួលប្រជាជន 1 ឆ្នាំបន្ទាប់ (ΔP)</option>
+            </select>
+        </div>
+
+        <div id="inputsContainer" class="space-y-4">
+            <!-- P0 -->
+            <div class="input-group" data-models="natural geometric exp_forecast exp_rate logistic allee">
+                <label class="block text-sm font-bold text-gray-400">ប្រជាជនដើមគ្រា / ចាប់ផ្តើម ($P_0$):</label>
+                <input type="number" id="inp_p0" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="16000000">
+            </div>
+
+            <!-- Pt -->
+            <div class="input-group" data-models="geometric exp_rate">
+                <label class="block text-sm font-bold text-gray-400">ប្រជាជនចុងក្រោយ / បច្ចុប្បន្ន ($P_t$):</label>
+                <input type="number" id="inp_pt" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="16500000">
+            </div>
+
+            <!-- B, D, I, E -->
+            <div class="grid grid-cols-2 gap-4 input-group" data-models="natural">
+                <div>
+                    <label class="block text-sm font-bold text-gray-400">កំណើត ($B$):</label>
+                    <input type="number" id="inp_b" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="300000">
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-gray-400">មរណភាព ($D$):</label>
+                    <input type="number" id="inp_d" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="90000">
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-gray-400">អន្តោ. ចូល ($I$):</label>
+                    <input type="number" id="inp_i" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="10000">
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-gray-400">អន្តោ. ចេញ ($E$):</label>
+                    <input type="number" id="inp_e" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="40000">
+                </div>
+            </div>
+
+            <!-- r -->
+            <div class="input-group" data-models="exp_forecast logistic allee">
+                <label class="block text-sm font-bold text-gray-400">អត្រាកំណើន $r$ (% ប្រចាំឆ្នាំ):</label>
+                <input type="number" step="0.01" id="inp_r" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="1.2">
+            </div>
+
+            <!-- t -->
+            <div class="input-group" data-models="geometric exp_forecast exp_rate logistic">
+                <label class="block text-sm font-bold text-gray-400">រយៈពេលគិតជាឆ្នាំ ($t$):</label>
+                <input type="number" id="inp_t" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="5">
+            </div>
+
+            <!-- K -->
+            <div class="input-group" data-models="logistic allee">
+                <label class="block text-sm font-bold text-gray-400">សមត្ថភាពទ្រទ្រង់អតិបរមា ($K$):</label>
+                <input type="number" id="inp_k" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="30000000">
+            </div>
+
+            <!-- A -->
+            <div class="input-group" data-models="allee">
+                <label class="block text-sm font-bold text-gray-400">កម្រិតប្រជាជនអប្បបរមា ($A$):</label>
+                <input type="number" id="inp_a" class="w-full bg-gray-700 rounded-lg px-4 py-2 mt-1 focus:ring-2 focus:ring-blue-500 outline-none" value="2000">
+                <p class="text-xs text-yellow-400 mt-1">*បើ $P_0$ តូចជាង $A$ នោះប្រជាជននឹងថយចុះ</p>
+            </div>
+        </div>
+
+        <button onclick="calculateResult()" class="w-full mt-8 bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-4 rounded-lg transition-colors shadow-lg hover:shadow-xl">
+            គណនាលទ្ធផល
+        </button>
+
+        <div id="resultBox" class="mt-6 p-4 bg-gray-900 border border-gray-700 rounded-lg hidden">
+            <h3 class="text-sm text-gray-400 mb-1">លទ្ធផលគណនា៖</h3>
+            <p id="resultText" class="text-2xl md:text-3xl font-bold text-green-400"></p>
+            <p id="resultDesc" class="text-sm text-gray-400 mt-2"></p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    // Format numbers with commas
+    const fmt = (num) => {
+        return Number(num).toLocaleString('en-US', { maximumFractionDigits: 4 });
+    };
+
+    // Update Input UI based on selected model
+    function updateUI() {
+        const type = document.getElementById('calcType').value;
+        const groups = document.querySelectorAll('.input-group');
+        
+        groups.forEach(group => {
+            const models = group.getAttribute('data-models').split(' ');
+            if (models.includes(type)) {
+                group.classList.add('active');
+            } else {
+                group.classList.remove('active');
+            }
+        });
+        document.getElementById('resultBox').classList.add('hidden');
+    }
+
+    // Calculation Logic
+    function calculateResult() {
+        const type = document.getElementById('calcType').value;
+        
+        // Get all values safely
+        const p0 = parseFloat(document.getElementById('inp_p0').value) || 0;
+        const pt = parseFloat(document.getElementById('inp_pt').value) || 0;
+        const t = parseFloat(document.getElementById('inp_t').value) || 0;
+        const r_percent = parseFloat(document.getElementById('inp_r').value) || 0;
+        const r = r_percent / 100; // convert to decimal
+        const b = parseFloat(document.getElementById('inp_b').value) || 0;
+        const d = parseFloat(document.getElementById('inp_d').value) || 0;
+        const i = parseFloat(document.getElementById('inp_i').value) || 0;
+        const e = parseFloat(document.getElementById('inp_e').value) || 0;
+        const k = parseFloat(document.getElementById('inp_k').value) || 0;
+        const a = parseFloat(document.getElementById('inp_a').value) || 0;
+
+        let resText = "";
+        let resDesc = "";
+
+        if (type === 'natural') {
+            if(p0 === 0) return alert('P0 មិនអាចស្មើ 0 ទេ');
+            let rate = (((b - d) + (i - e)) / p0) * 100;
+            resText = rate.toFixed(4) + " %";
+            resDesc = "អត្រាកំណើនធម្មជាតិ (Natural Increase Rate) ក្នុងឆ្នាំនោះ។";
+            
+        } else if (type === 'geometric') {
+            if(p0 === 0 || t === 0) return alert('P0 និង t មិនអាចស្មើ 0 ទេ');
+            let rate = (Math.pow(pt / p0, 1 / t) - 1) * 100;
+            resText = rate.toFixed(4) + " %";
+            resDesc = `អត្រាកំណើនធរណីមាត្រប្រចាំឆ្នាំ ក្នុងចន្លោះពេល ${t} ឆ្នាំ។`;
+
+        } else if (type === 'exp_forecast') {
+            let finalP = p0 * Math.exp(r * t);
+            resText = Math.round(finalP).toLocaleString('en-US') + " នាក់";
+            resDesc = `ចំនួនប្រជាជនទស្សន៍ទាយនៅ ${t} ឆ្នាំទៅមុខ តាមម៉ូដែលអិចស្ប៉ូណង់ស្យែល។`;
+
+        } else if (type === 'exp_rate') {
+            if(p0 === 0 || t === 0) return alert('P0 និង t មិនអាចស្មើ 0 ទេ');
+            let rate = (Math.log(pt / p0) / t) * 100;
+            resText = rate.toFixed(4) + " %";
+            resDesc = `អត្រាកំណើនបន្តបន្ទាប់ (Continuous Rate) ក្នុងរយៈពេល ${t} ឆ្នាំ។`;
+
+        } else if (type === 'logistic') {
+            if(p0 === 0) return alert('P0 មិនអាចស្មើ 0 ទេ');
+            let A_const = (k - p0) / p0;
+            let finalP = k / (1 + (A_const * Math.exp(-r * t)));
+            resText = Math.round(finalP).toLocaleString('en-US') + " នាក់";
+            resDesc = `ចំនួនប្រជាជននៅ ${t} ឆ្នាំទៅមុខ គិតបញ្ចូលកត្តាដែនកំណត់ (K=${fmt(k)})។`;
+
+        } else if (type === 'allee') {
+            if(k === 0 || a === 0) return alert('K និង A មិនអាចស្មើ 0 ទេ');
+            // dP/dt
+            let dP = r * p0 * (1 - (p0 / k)) * ((p0 / a) - 1);
+            let nextYearP = p0 + dP;
+            let statusStr = dP >= 0 ? "កើនឡើង" : "ថយចុះ (ហានិភ័យ)";
+            let colorStr = dP >= 0 ? "text-green-400" : "text-red-400";
+            
+            resText = `<span class="${colorStr}">${Math.round(nextYearP).toLocaleString('en-US')} នាក់</span>`;
+            resDesc = `ប្រជាជនបន្ទាប់ពី ១ខួប (1 ជំហាន)។ បំរែបំរួលគឺ ${statusStr} ចំនួន ${Math.round(dP).toLocaleString('en-US')} នាក់ ពីព្រោះ P0 ${p0 >= a ? 'ធំជាង ឬស្មើ' : 'តូចជាង'} កម្រិតអប្បបរមា A។`;
+        }
+
+        document.getElementById('resultText').innerHTML = resText;
+        document.getElementById('resultDesc').innerHTML = resDesc;
+        document.getElementById('resultBox').classList.remove('hidden');
+    }
+
+    // Initialize UI on load
+    window.onload = updateUI;
+
+</script>
+</body>
+</html>
